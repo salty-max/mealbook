@@ -56,11 +56,11 @@ ns.data = {
     [2539] = { item = 2680, made = { 1, 1 }, learn = 10, yellow = 50, grey = 90, chapter = "meat", reagents = { 2672, 1, 2678, 1 }, effects = { "agility" }, trainer = true }, -- Spiced Wolf Meat
     [6413] = { item = 5473, made = { 1, 1 }, learn = 20, yellow = 60, grey = 100, chapter = "meat", reagents = { 5466, 1 }, effects = { "none" }, items = { 5483 } }, -- Scorpid Surprise
     [1249957] = { item = 249865, made = { 1, 1 }, learn = 25, yellow = 30, grey = 45, chapter = "drink", reagents = { 159, 1, 2447, 2 }, effects = { "healing" }, items = { 249879 } }, -- Peace Tea
-    [1270633] = { item = 263509, made = { 1, 1 }, learn = 25, yellow = 30, grey = 45, chapter = "bake", reagents = { 6889, 2, 10284, 1 }, effects = { "stamina" }, items = { 263511 } }, -- Skywall Souffle
+    [1270633] = { item = 263509, made = { 1, 1 }, learn = 25, yellow = 30, grey = 45, chapter = "bake", reagents = { 6889, 1, 2678, 1 }, effects = { "stamina" }, items = { 263511 } }, -- Skywall Souffle
     [1249963] = { item = 249871, made = { 1, 1 }, learn = 25, yellow = 30, grey = 45, chapter = "drink", reagents = { 159, 1, 2678, 1, 1475, 1 }, effects = { "spirit" }, items = { 249885 } }, -- Venomous Smoothie
     [1250156] = { item = 250079, made = { 1, 1 }, learn = 25, yellow = 35, grey = 75, chapter = "meat", reagents = { 3685, 1, 2678, 4 }, effects = { "intellect" }, items = { 250187 } }, -- Tasty Raptor Bites
     [2795] = { item = 2888, made = { 1, 1 }, learn = 25, yellow = 60, grey = 100, chapter = "meat", reagents = { 2886, 1, 2894, 1 }, effects = { "strength" }, items = { 2889 } }, -- Beer Basted Boar Ribs
-    [1270635] = { item = 263512, made = { 1, 1 }, learn = 35, yellow = 40, grey = 55, chapter = "fish", reagents = { 2675, 1, 10284, 1 }, effects = { "intellect" }, items = { 263513 } }, -- Pincer Bites
+    [1270635] = { item = 263512, made = { 1, 1 }, learn = 35, yellow = 40, grey = 55, chapter = "fish", reagents = { 2675, 1, 2678, 1 }, effects = { "intellect" }, items = { 263513 } }, -- Pincer Bites
     [21144] = { item = 17198, made = { 1, 1 }, learn = 35, yellow = 75, grey = 115, chapter = "drink", reagents = { 6889, 1, 1179, 1, 17196, 1, 17194, 1 }, effects = { "stamina", "spirit" }, items = { 17201 } }, -- Egg Nog
     [6414] = { item = 5474, made = { 2, 2 }, learn = 35, yellow = 75, grey = 115, chapter = "meat", reagents = { 5467, 1, 2678, 1 }, effects = { "stamina" }, items = { 5484 } }, -- Roasted Kodo Meat
     [8607] = { item = 6890, made = { 1, 1 }, learn = 40, yellow = 80, grey = 120, chapter = "meat", reagents = { 3173, 1 }, effects = { "strength" }, items = { 6892 } }, -- Smoked Bear Meat
